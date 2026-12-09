@@ -64,7 +64,7 @@ const ProfileSection = () => {
         <div className="profile-copy-reveal">
           <p className="game-eyebrow mb-5 text-[9px] uppercase text-cyan-200 sm:text-[10px]">Profile / Meet the person behind the portfolio</p>
           <h2 id="profile-heading" className="mb-3 text-3xl font-bold tracking-tight text-white sm:text-5xl">
-            Who&apos;s Deisia<span className="text-pink-200">?</span>
+            Who&apos;s Deisia / Deisia<span className="text-pink-200">?</span>
           </h2>
           <p className="mb-6 text-sm text-slate-200/65 sm:text-base">
             <span className="text-white/45">Pronounced:</span>{" "}
