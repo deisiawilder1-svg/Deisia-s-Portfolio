@@ -32,7 +32,7 @@ const projects: Project[] = [
     description:
       'A barbershop website built as a collaborative JavaScript project with classmates. This project gave me hands-on experience with JavaScript and working as part of a development team.',
     technologies: ['JavaScript', 'HTML', 'CSS'],
-    previewImage: '/images/barber.png',
+    previewImage: '/images/barber2.png',
     githubUrl: 'https://github.com/deisiawilder1-svg/barbershop',
     demoUrl: '',
     isPlaceholder: false,
