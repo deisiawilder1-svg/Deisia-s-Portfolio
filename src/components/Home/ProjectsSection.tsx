@@ -13,6 +13,7 @@ type Project = {
 
 // Replace this placeholder with real project details when they are ready.
 // Add more objects to this array to display more project cards.
+// testing github connection
 const projects: Project[] = [
   {
     id: 'serving-coffee',
