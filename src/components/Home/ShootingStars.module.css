@@ -1,0 +1,189 @@
+.night {
+  position: absolute;
+  inset: -100%;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  transform: rotateZ(45deg);
+}
+
+.shootingStar {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  height: 2px;
+  background: linear-gradient(
+    -45deg,
+    rgba(95, 145, 255, 1),
+    rgba(0, 0, 255, 0)
+  );
+  border-radius: 999px;
+  filter: drop-shadow(0 0 6px rgba(105, 155, 255, 1));
+  animation:
+    tail 3000ms ease-in-out infinite,
+    shooting 3000ms ease-in-out infinite;
+}
+
+.shootingStar::before,
+.shootingStar::after {
+  content: '';
+  position: absolute;
+  top: calc(50% - 1px);
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    -45deg,
+    rgba(0, 0, 255, 0),
+    rgba(95, 145, 255, 1),
+    rgba(0, 0, 255, 0)
+  );
+  border-radius: 100%;
+  transform: translateX(50%) rotateZ(45deg);
+}
+
+.shootingStar::after {
+  transform: translateX(50%) rotateZ(-45deg);
+}
+
+.shootingStar:nth-child(1) {
+  top: calc(50% - 180px);
+  left: calc(50% - 300px);
+  animation-delay: 650ms;
+}
+
+.shootingStar:nth-child(2) {
+  top: calc(50% - 50px);
+  left: calc(50% - 190px);
+  animation-delay: 150ms;
+}
+
+.shootingStar:nth-child(3) {
+  top: calc(50% - 140px);
+  left: calc(50% + 210px);
+  animation-delay: 1600ms;
+}
+
+.shootingStar:nth-child(4) {
+  top: calc(50% + 80px);
+  left: calc(50% - 280px);
+  animation-delay: 470ms;
+}
+
+.shootingStar:nth-child(5) {
+  top: calc(50% - 20px);
+  left: calc(50% + 100px);
+  animation-delay: 2.7s;
+}
+
+.shootingStar:nth-child(6) {
+  top: calc(50% - 210px);
+  left: calc(50% - 60px);
+  animation-delay: 350ms;
+}
+
+.shootingStar:nth-child(n + 7) {
+  top: 60%;
+  left: 20%;
+  animation-delay: 3.2s;
+}
+
+.shootingStar:nth-child(n + 7)::before,
+.shootingStar:nth-child(n + 7)::after {
+  width: 20px;
+}
+
+.shootingStar:nth-child(8) {
+  top: 25%;
+  left: 70%;
+  animation-delay: 1.1s;
+}
+.shootingStar:nth-child(9) {
+  top: 45%;
+  left: 35%;
+  animation-delay: 4.1s;
+}
+.shootingStar:nth-child(10) {
+  top: 70%;
+  left: 65%;
+  animation-delay: 2.1s;
+}
+.shootingStar:nth-child(11) {
+  top: 15%;
+  left: 45%;
+  animation-delay: 5.2s;
+}
+.shootingStar:nth-child(12) {
+  top: 85%;
+  left: 30%;
+  animation-delay: 4.7s;
+}
+.shootingStar:nth-child(13) {
+  top: 35%;
+  left: 80%;
+  animation-delay: 6.1s;
+}
+.shootingStar:nth-child(14) {
+  top: 75%;
+  left: 15%;
+  animation-delay: 7.3s;
+}
+.shootingStar:nth-child(15) {
+  top: 10%;
+  left: 75%;
+  animation-delay: 5.8s;
+}
+.shootingStar:nth-child(16) {
+  top: 55%;
+  left: 10%;
+  animation-delay: 8.2s;
+}
+.shootingStar:nth-child(17) {
+  top: 65%;
+  left: 85%;
+  animation-delay: 6.8s;
+}
+.shootingStar:nth-child(18) {
+  top: 30%;
+  left: 55%;
+  animation-delay: 9.1s;
+}
+.shootingStar:nth-child(19) {
+  top: 90%;
+  left: 75%;
+  animation-delay: 7.9s;
+}
+.shootingStar:nth-child(20) {
+  top: 20%;
+  left: 15%;
+  animation-delay: 10.2s;
+}
+
+@keyframes tail {
+  0% {
+    width: 0;
+  }
+
+  30% {
+    width: 100px;
+  }
+
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes shooting {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(300px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .night {
+    display: none;
+  }
+}
